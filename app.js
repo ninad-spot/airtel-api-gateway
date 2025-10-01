@@ -8,7 +8,7 @@ app.use(cors())
 app.use(express.json())
 dontenv.config()
 
-app.use('/hht/airtel', airtelRoutes)
+app.use('/gateway/airtel', airtelRoutes)
 
 
 
