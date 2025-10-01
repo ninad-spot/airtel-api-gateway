@@ -12,4 +12,4 @@ app.use('/hht/airtel', airtelRoutes)
 
 
 
-app.listen(7090, () => console.log("server running"))
+app.listen(5020, () => console.log("server running"))
